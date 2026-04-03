@@ -1,4 +1,4 @@
-## Welcome to the LinkShort wiki!
+## LinkShort Project Introduction
 
 This project is an alternative link shortening service that tries to respect a users privacy by not recording personal information where possible when either creating or clicking links made by this application. 
 
