@@ -10,7 +10,7 @@ If you wish to contribute, please read the `contributing.md` file in the reposit
 
 This is a list of tooling used by this repository
 - PR checks are NOT currently set to fail if a vulnerability is found, please review your PR scans before requesting a review.
-- Unfixed vulnerabilities of medium severity or higher must be justified to a PR reviewer or CODEOWNER before merging.
+- Unfixed vulnerabilities of medium severity or higher must be justified to a PR reviewer or `CODEOWNER` before merging.
 
 | Capability                      | Tools                                                                                                                                             |
 | ----------                      | -------                                                                                                                                           |
