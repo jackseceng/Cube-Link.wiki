@@ -24,7 +24,7 @@ This is an open source project, allowing you to modify and/or remove the backend
 - [x] Custom URLs users enter in the main form
 - [x] Statistics page for URLs to see how many clicks links have got (go to `tld/url/stats` to see them)
 
-## DevSecOps
+## Pipeline Automation
 
 Code Linting:
 - [x] [Super Linter](https://github.com/super-linter/super-linter)
