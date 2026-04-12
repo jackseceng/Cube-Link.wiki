@@ -8,15 +8,15 @@ If you wish to contribute, please read the `contributing.md` file in the reposit
 
 ## Checking PRs
 
-The security checks and summary action that provide results are triggered by you setting your PR to "Ready for Review"
-
+The security checks and summary action that provide results are triggered by you setting your PR to `Ready for Review`.
 > [!NOTE]
-> This can be reversed and triggered again if you commit changes ahead of your latest review
+> This can be reversed and triggered again if you commit changes ahead of your PRs latest action run.
 
-Unfixed vulnerabilities of medium severity or higher must be justified to a PR reviewer or `CODEOWNER` before merging.
+>[!TIP]
+> Run the tooling locally on your changes first, for a faster feedback loop than PRs give you.
 
 > [!CAUTION]
-> If a an unfixed vulnerability is found, the required PR checks will fail, blocking your PR. 
+> A PR with an unfixed vulnerability of medium severity or higher will be blocked from merging, unless fixed or justified to a `CODEOWNER`.
 
 ## Tooling
 
