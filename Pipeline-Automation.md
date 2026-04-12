@@ -6,11 +6,21 @@ The aim is to use free and open source tools wherever possible to detect bugs, v
 
 If you wish to contribute, please read the `contributing.md` file in the repository for details on what tooling you will need to make sure your PRs will merge successfully.
 
+## Checking PRs
+
+The security checks and summary action that provide results are triggered by you setting your PR to "Ready for Review"
+
+> [!NOTE]
+> This can be reversed and triggered again if you commit changes ahead of your latest review
+
+Unfixed vulnerabilities of medium severity or higher must be justified to a PR reviewer or `CODEOWNER` before merging.
+
+> [!CAUTION]
+> If a an unfixed vulnerability is found, the required PR checks will fail, blocking your PR. 
+
 ## Tooling
 
-This is a list of tooling used by this repository
-- PR checks are NOT currently set to fail if a vulnerability is found, please review your PR scans before requesting a review.
-- Unfixed vulnerabilities of medium severity or higher must be justified to a PR reviewer or `CODEOWNER` before merging.
+This is a list of tooling used by this repository:
 
 | Capability                      | Tools                                                                                                                                             |
 | ----------                      | -------                                                                                                                                           |
