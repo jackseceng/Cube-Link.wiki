@@ -8,9 +8,7 @@ If you wish to contribute, please read the `contributing.md` file in the reposit
 
 ## Checking PRs
 
-The security checks and summary action that provide results are triggered by you setting your PR to `Ready for Review`.
-> [!NOTE]
-> This can be reversed and triggered again if you commit changes ahead of your PRs latest action run.
+PRs are checked automatically when they are raised, the comment action must show 0 vulnerabilities to be acceptable for merge.
 
 >[!TIP]
 > Run the tooling locally on your changes first, for a faster feedback loop than PRs give you.
